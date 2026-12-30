@@ -6,4 +6,7 @@
 
 **Goal:** Implement the feature request in /var/lib/claude-runner/items/14/issue.md (snapshot of issue #14)
 **Requirements**: TBD
-**Plans:** 0 plans
+**Plans:** 1 plans
+
+Plans:
+- [ ] 14-01-PLAN.md — add executable blue.sh with byte-exact blue OK output
