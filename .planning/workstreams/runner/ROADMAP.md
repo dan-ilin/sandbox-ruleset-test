@@ -6,4 +6,7 @@
 
 **Goal:** Implement the feature request in /var/lib/claude-runner/items/20/issue.md (snapshot of issue #20)
 **Requirements**: TBD
-**Plans:** 0 plans
+**Plans:** 1 plans
+
+Plans:
+- [ ] 20-01-PLAN.md — Create executable red.sh that prints OK in red
